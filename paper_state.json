@@ -5,8 +5,8 @@
   "last_ts": 1797782400,
   "last_price_eur": 43936.9,
   "equity_eur": 100.0,
-  "last_checked_utc": "2026-12-20T20:00:33+00:00",
-  "last_result": "Halten: keine zugelassene Strategie",
+  "last_checked_utc": "2026-12-20T23:29:26+00:00",
+  "last_result": "Halten: Kerze bereits verarbeitet",
   "strategy": "Keine zugelassen",
   "legacy_snapshot": {
     "cash_eur": 100.0,
@@ -2138,6 +2138,11 @@
       "time": "2026-12-20T20:00:33+00:00",
       "candle": 1797782400,
       "reason": "Halten: keine zugelassene Strategie"
+    },
+    {
+      "time": "2026-12-20T23:29:26+00:00",
+      "candle": 1797782400,
+      "reason": "Halten: Kerze bereits verarbeitet"
     }
   ],
   "realized_pnl_eur": 0.0,
