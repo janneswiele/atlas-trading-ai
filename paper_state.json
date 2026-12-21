@@ -2,11 +2,11 @@
   "cash_eur": 100.0,
   "btc": 0.0,
   "entry_eur": null,
-  "last_ts": 1797782400,
-  "last_price_eur": 43936.9,
+  "last_ts": 1797811200,
+  "last_price_eur": 42677.9,
   "equity_eur": 100.0,
-  "last_checked_utc": "2026-12-20T23:29:26+00:00",
-  "last_result": "Halten: Kerze bereits verarbeitet",
+  "last_checked_utc": "2026-12-21T05:30:00+00:00",
+  "last_result": "Halten: keine zugelassene Strategie",
   "strategy": "Keine zugelassen",
   "legacy_snapshot": {
     "cash_eur": 100.0,
@@ -1076,6 +1076,11 @@
       "time": "2026-12-20T20:00:33+00:00",
       "equity_eur": 100.0,
       "buy_hold_eur": 63.13119873641608
+    },
+    {
+      "time": "2026-12-21T05:30:00+00:00",
+      "equity_eur": 100.0,
+      "buy_hold_eur": 61.3221912914405
     }
   ],
   "decisions": [
@@ -2143,6 +2148,11 @@
       "time": "2026-12-20T23:29:26+00:00",
       "candle": 1797782400,
       "reason": "Halten: Kerze bereits verarbeitet"
+    },
+    {
+      "time": "2026-12-21T05:30:00+00:00",
+      "candle": 1797811200,
+      "reason": "Halten: keine zugelassene Strategie"
     }
   ],
   "realized_pnl_eur": 0.0,
@@ -2152,12 +2162,12 @@
   "peak_equity_eur": 100.0,
   "halted": false,
   "accounting_note": "v0.4 metrics start at migration; legacy cost basis unknown for existing position. Original CSV retained.",
-  "risk_day": "2026-12-20",
+  "risk_day": "2026-12-21",
   "day_start_equity": 100.0,
   "benchmark": {
     "time": "2026-11-03T17:01:44+00:00",
     "initial_equity": 100.0,
     "qty": 0.0014390183679916409
   },
-  "last_success_utc": "2026-12-20T20:00:33+00:00"
+  "last_success_utc": "2026-12-21T05:30:00+00:00"
 }
