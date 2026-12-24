@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_attempt_utc": "2026-12-24T15:40:44+00:00",
+  "last_attempt_utc": "2026-12-24T21:16:42+00:00",
   "decision": "Halten: keine zugelassene Strategie",
   "equity_eur": 100.0,
-  "candle_ts": 1798099200
+  "candle_ts": 1798128000
 }
