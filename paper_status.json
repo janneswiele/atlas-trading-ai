@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_attempt_utc": "2026-12-26T20:06:47+00:00",
-  "decision": "Halten: keine zugelassene Strategie",
+  "last_attempt_utc": "2026-12-26T23:38:57+00:00",
+  "decision": "Halten: Kerze bereits verarbeitet",
   "equity_eur": 100.0,
   "candle_ts": 1798300800
 }
