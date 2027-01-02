@@ -2,10 +2,10 @@
   "cash_eur": 100.0,
   "btc": 0.0,
   "entry_eur": null,
-  "last_ts": 1798848000,
-  "last_price_eur": 44455.0,
+  "last_ts": 1798876800,
+  "last_price_eur": 44369.0,
   "equity_eur": 100.0,
-  "last_checked_utc": "2027-01-02T06:00:35+00:00",
+  "last_checked_utc": "2027-01-02T15:17:39+00:00",
   "last_result": "Halten: keine zugelassene Strategie",
   "strategy": "Keine zugelassen",
   "legacy_snapshot": {
@@ -1251,6 +1251,11 @@
       "time": "2027-01-02T06:00:35+00:00",
       "equity_eur": 100.0,
       "buy_hold_eur": 63.87563619252557
+    },
+    {
+      "time": "2027-01-02T15:17:39+00:00",
+      "equity_eur": 100.0,
+      "buy_hold_eur": 63.75206618436997
     }
   ],
   "decisions": [
@@ -2498,6 +2503,11 @@
       "time": "2027-01-02T06:00:35+00:00",
       "candle": 1798848000,
       "reason": "Halten: keine zugelassene Strategie"
+    },
+    {
+      "time": "2027-01-02T15:17:39+00:00",
+      "candle": 1798876800,
+      "reason": "Halten: keine zugelassene Strategie"
     }
   ],
   "realized_pnl_eur": 0.0,
@@ -2514,5 +2524,5 @@
     "initial_equity": 100.0,
     "qty": 0.0014390183679916409
   },
-  "last_success_utc": "2027-01-02T06:00:35+00:00"
+  "last_success_utc": "2027-01-02T15:17:39+00:00"
 }
